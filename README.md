@@ -12,7 +12,7 @@
 
 1. โหลดไฟล์ zip จากหน้า Releases แล้วแตกไฟล์
 2. เปิดโฟลเดอร์เกม (Steam → คลิกขวาที่เกม → Manage → Browse local files)
-3. **สำรองไฟล์เดิมก่อน** — เข้า `runtime\media\data\` แล้วเก็บ `db.aston.en.par` กับ `font.aston.par` ไว้
+3. **สำรองไฟล์เดิมก่อน** — เข้า `runtime\media\data\` แล้วเก็บ 3 ไฟล์นี้ไว้: `db.aston.en.par` `font.aston.par` และ `ui.aston.en.par`
 4. ลากโฟลเดอร์ `runtime` จากม็อดไปวางทับในโฟลเดอร์เกม แล้วตอบ Replace
 5. เปิดเกม ตั้งภาษาข้อความเป็น **English** (ม็อดใส่คำแปลไว้ในช่องภาษาอังกฤษ ตั้งภาษาอื่นจะไม่เห็นไทย)
 
